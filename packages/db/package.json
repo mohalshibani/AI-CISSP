@@ -1,0 +1,21 @@
+{
+  "name": "@identity/db",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@identity/domain": "workspace:*",
+    "@identity/contracts": "workspace:*",
+    "pg": "^8.13.1",
+    "@electric-sql/pglite": "^0.5.8"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.10",
+    "typescript": "^5.7.0"
+  }
+}

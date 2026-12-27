@@ -1,0 +1,23 @@
+{
+  "name": "identity-delivery-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./scripts/dev-runner.mjs",
+    "lint": "node ./scripts/lint-runner.mjs",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:security": "vitest run tests/security",
+    "test:performance": "vitest run tests/performance",
+    "test:e2e": "playwright test",
+    "build": "pnpm -r build",
+    "db:migrate": "node ./scripts/db-migrate.mjs",
+    "seed:demo": "node ./scripts/seed-demo.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.8"
+  }
+}
